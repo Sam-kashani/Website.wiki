@@ -1,35 +1,50 @@
-# Personas
+# Persona's
 
-## Persona 1 – Karen De Smet (ouder)
-- **Leeftijd**: 38  
-- **Beroep**: HR-consultant  
-- **Doel**: Zomerkampen vinden waar haar twee kinderen (7 en 9 jaar) veilig en creatief kunnen spelen.  
-- **Gedrag**: Gebruikt vaak mobiele apps, verwacht duidelijk overzicht en snelle inschrijving.  
-- **Pijnpunten**: Administratieve rompslomp en onduidelijke websites.
 
----
+## Persona 1 – Sarah Van Massenhove (ouder, gebruiker)
 
-## Persona 2 – Milan Jacobs (deelnemer)
-- **Leeftijd**: 14  
-- **Profiel**: Tiener die houdt van techniek en gamen.  
-- **Doel**: Zelf STEM-kamp kiezen waar hij mag experimenteren met robotica.  
-- **Gedrag**: Bekijkt vooral visuele content (foto’s, video’s), minder tekstgericht.  
-- **Pijnpunten**: Moeilijk inschrijven via ouders, wil zelf kunnen kiezen.
+- Leeftijd: 40  
+- Situatie: Moeder van 3 kinderen (6, 9 en 11 jaar)  
+- Beroep: Administratief bediende in een ziekenhuis  
+- Doel: Tijdens haar drukke werkdagen snel en efficiënt zomerkampen vinden die aansluiten bij de interesses en leeftijden van haar kinderen  
+- Gedrag: Zoekt tijdens de middagpauze op haar smartphone, verwacht gebruiksvriendelijke en overzichtelijke webpagina's  
+- Pijnpunten:  
+  - Ze vindt het verwarrend dat ze niet weet of haar inschrijving succesvol was  
+  - Ze raakt soms de weg kwijt omdat de navigatie niet duidelijk aangeeft waar ze naartoe moet na het inschrijven  
 
 ---
 
-## Persona 3 – Wouter Peeters (beheerder)
-- **Leeftijd**: 31  
-- **Functie**: Medewerker jeugddienst gemeente  
-- **Doel**: Snel kampdata beheren, max. deelnemers controleren, vlot inschrijvingen opvolgen  
-- **Gedrag**: Werkt op desktop, houdt van overzicht en filtermogelijkheden  
-- **Pijnpunten**: Geen centraal overzicht, manueel bijhouden van Excel-lijsten
+## Persona 2 – Hanne Van Eyck (jongvolwassene, gebruiker)
+
+- Leeftijd: 19  
+- Situatie: Student communicatiewetenschappen die zichzelf wil inschrijven voor een kamp als begeleider  
+- Beroep: Student  
+- Doel: Een zomerkamp vinden dat past bij haar vrije periode en interesses  
+- Gedrag: Gebruikt haar laptop of tablet, navigeert intuïtief en leest vooral korte, duidelijke teksten  
+- Pijnpunten:  
+  - Ze vindt het storend dat ze zich niet meteen kan inschrijven zonder eerst te begrijpen hoe het platform werkt  
+  - Ze verwacht een snellere flow tussen detailpagina en bevestiging van inschrijving  
 
 ---
 
-## Persona 4 – Ellen Desmet (vrijwilliger en tijdelijke beheerder)
-- **Leeftijd**: 22  
-- **Profiel**: Student leerkracht lager onderwijs  
-- **Doel**: Tijdelijk kampen en activiteiten beheren via intuïtieve interface  
-- **Gedrag**: Visueel ingesteld, snel vertrouwd met digitale tools  
-- **Pijnpunten**: Moeilijke interfaces of bugs, onvoldoende foutmeldingen
+## Persona 3 – Leen Coppens (beheerder)
+
+- Leeftijd: 29  
+- Functie: Medewerker jeugdbeleid bij stad Mechelen  
+- Doel: Kampen, activiteiten en deelnemers eenvoudig beheren via één centraal platform  
+- Gedrag: Werkt met Excel en Outlook, maar staat open voor gebruiksvriendelijke digitale tools  
+- Pijnpunten:  
+  - Vindt het lastig als er geen snel overzicht is per kamp  
+  - Moet vaak handmatig data bijhouden als het platform onvolledig is  
+
+---
+
+## Persona 4 – Thijs Goossens (bezoeker)
+
+- Leeftijd: 17  
+- Profiel: Scholier, creatief, houdt van toneel en muziek  
+- Doel: Zoekt zelf een zomerkamp om deze zomer aan deel te nemen  
+- Gedrag: Bezoekt de site via tablet of smartphone, let op visuele layout en activiteitentypes  
+- Pijnpunten:  
+  - Hij vindt het jammer dat er geen filter is op leeftijd of thema voordat hij verder klikt  
+  - Hij heeft weinig geduld voor tekstblokken en mist visuele samenvattingen (iconen, badges, foto's)
