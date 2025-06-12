@@ -1,6 +1,6 @@
 ### Activity Diagram 1 – Inschrijven in kamp
 
-Deze flow toont hoe een ingelogde gebruiker zich kan inschrijven op een kamp, directe bevestiging krijgt, en de inschrijving nadien kan terugvinden onder "Mijn kampen".
+Deze flow toont hoe een gebruiker zich kan inschrijven op een kamp, directe bevestiging krijgt, en de inschrijving nadien kan terugvinden onder "Mijn kampen".
 
 `Start`
 
