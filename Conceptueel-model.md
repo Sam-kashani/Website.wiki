@@ -43,7 +43,7 @@ Voorbeelden zijn: boogschieten, knutselen, robotica, bosspel …
 ---
 
 ### 5. **UserRegister**
-Deze klasse wordt gebruikt bij het registreren van een nieuwe gebruiker (ouder). Ze bevat:
+Deze klasse wordt gebruikt bij het registreren van een nieuwe gebruiker (ouder of kind +12). Ze bevat:
 - gebruikersnaam
 - wachtwoord
 - naam
