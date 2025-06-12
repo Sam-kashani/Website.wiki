@@ -19,7 +19,7 @@ UML-diagram van de klassenstructuur, met alle attributen en relaties zoals geïm
 ### [Conceptueel model](./Conceptueel-model)
 Beschrijving van de belangrijkste concepten in de applicatie en hoe ze logisch met elkaar verbonden zijn.
 
-### [Persona's](./Personas)
+### [Persona's](./Persona's)
 Vier realistische persona’s die de belangrijkste rollen vertegenwoordigen: ouder, jongvolwassene, beheerder en bezoeker.
 
 ### [Use Case Diagram](./Use-Case-Diagram)
