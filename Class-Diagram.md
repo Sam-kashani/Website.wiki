@@ -1,3 +1,6 @@
+<img width="529" alt="Screenshot 2025-06-12 at 9 21 30 PM" src="https://github.com/user-attachments/assets/285f483e-8221-4b46-83fd-3010368fb4fe" />
+
+
 ## 📘 Klassen
 
 ### Participant
@@ -46,5 +49,4 @@
 - **Registration → SummerCamp**: Many-to-One * ↔ 1
 - **SummerCamp → Activity**: 1-N relatie via summerCampId 1 ↔ *
 
-<img width="529" alt="Screenshot 2025-06-12 at 9 21 30 PM" src="https://github.com/user-attachments/assets/285f483e-8221-4b46-83fd-3010368fb4fe" />
 
