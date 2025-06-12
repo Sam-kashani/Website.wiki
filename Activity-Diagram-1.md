@@ -2,47 +2,84 @@
 
 Deze flow toont hoe een ingelogde gebruiker zich kan inschrijven op een kamp, directe bevestiging krijgt, en de inschrijving nadien kan terugvinden onder "Mijn kampen".
 
-````Start````
+`Start`
 
-````↓````
+`↓`
 
-````Gebruiker bekijkt lijst van kampen````
+`Gebruiker bekijkt lijst van kampen`
 
-````↓````
+`↓`
 
-````Klik op "Bekijk kampdetails"````
+`Klik op "Bekijk kampdetails"`
 
-````↓````
+`↓`
 
-````[Is gebruiker ingelogd?]````
+`[Is gebruiker ingelogd?]`
 
-````├── Nee → inschrijfknop niet zichtbaar````
+`├── Nee → inschrijfknop niet zichtbaar`
 
-````└── Ja → toon knop "Inschrijven"````
+    `↓`
 
-````↓````
+    `Gebruiker klikt op "Inloggen"`
 
-````Klik op "Inschrijven"````
+    `↓`
 
-````↓````
+    `Klik op "Nog geen account? → Registreren"`
 
-````Inschrijving wordt opgeslagen````
+    `↓`
 
-````↓````
+    `Gebruiker vult registratiegegevens in`
 
-````Toon knop "Uitschrijven"````
+    `↓`
 
-````↓````
+    `[Zijn gegevens correct en geldig?]`
 
-````Gebruiker opent "Mijn kampen"````
+    `├── Nee → blijft op formulier`
 
-````↓````
+    `└── Ja → Account wordt aangemaakt`
 
-````Toont lijst met eigen inschrijvingen````
+      `↓`
 
-````↓````
+      `Toont bevestiging op homepage`
 
-````Einde````
+      `↓`
+
+      `Gebruiker logt in`
+
+      `↓`
+
+      `Navigeer opnieuw naar kampdetails`
+
+      `↓`
+
+      `Inschrijfknop is nu zichtbaar`
+
+`└── Ja → Inschrijfknop zichtbaar`
+
+`↓`
+
+`Klik op "Inschrijven"`
+
+`↓`
+
+`Inschrijving wordt opgeslagen`
+
+`↓`
+
+`Toon knop "Uitschrijven"`
+
+`↓`
+
+`Gebruiker opent "Mijn kampen"`
+
+`↓`
+
+`Toont lijst met eigen inschrijvingen`
+
+`↓`
+
+`Einde`
+
 
 > Geen formulier nodig — één klik volstaat.  
 > Visuele feedback = knop "Uitschrijven"  
