@@ -1,1 +1,28 @@
-Welcome to the Website wiki!
+# SummerCamp Webapp – Analyse
+
+Welkom op de projectwiki van **SummerCamp**, een webapplicatie ontwikkeld in het kader van de module *Advanced Programming Techniques*.  
+Deze applicatie maakt het mogelijk om zomerkampen te beheren, deelnemers in te schrijven en activiteiten te koppelen aan kampen.
+
+---
+
+## Overzicht van de inhoud
+
+### [Activity Diagram 1](./Activity-Diagram-1)
+Flow van de inschrijving op een kamp, met logincontrole, directe registratie en toegang tot “Mijn kampen”.
+
+### [Activity Diagram 2](./Activity-Diagram-2)
+Flow van het filteren en bekijken van zomerkampen via de overzichtspagina.
+
+### [Class Diagram](./Class-Diagram)
+UML-diagram van de klassenstructuur, met alle attributen en relaties zoals geïmplementeerd in de backend.
+
+### [Conceptueel model](./Conceptueel-model)
+Beschrijving van de belangrijkste concepten in de applicatie en hoe ze logisch met elkaar verbonden zijn.
+
+### [Persona's](./Personas)
+Vier realistische persona’s die de belangrijkste rollen vertegenwoordigen: ouder, jongvolwassene, beheerder en bezoeker.
+
+### [Use Case Diagram](./Use-Case-Diagram)
+Een volledig uitgewerkt overzicht van alle actoren en de acties die zij kunnen uitvoeren binnen het systeem.
+
+---
