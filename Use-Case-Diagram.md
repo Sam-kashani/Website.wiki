@@ -1,5 +1,4 @@
-
-<img width="591" alt="Screenshot 2025-06-12 at 10 29 27 PM" src="https://github.com/user-attachments/assets/90594492-257c-4068-92e2-cc25a75bf8ae" />
+<img width="565" alt="Screenshot 2025-06-13 at 9 37 38 AM" src="https://github.com/user-attachments/assets/d48f350b-b8f4-432b-9a66-455aa5d8fcb8" />
 
 ## Actoren
 
@@ -32,9 +31,10 @@
 
 ## Beheerder
 
-- Kamp aanmaken  
-- Kamp wijzigen  
-- Kamp verwijderen  
+- Kampen doorzoeken  
+- Filter toepassen op kampen  
+- Kampdetails bekijken 
+- Kamp beheren   
 - Activiteiten beheren (toevoegen of wijzigen per kamp)  
 - Inschrijvingen van alle kampen bekijken  
 - Gebruikerslijst raadplegen  
