@@ -25,4 +25,6 @@ Vier realistische persona’s die de belangrijkste rollen vertegenwoordigen: oud
 ### [Use Case Diagram](./Use-Case-Diagram)
 Een volledig uitgewerkt overzicht van alle actoren en de acties die zij kunnen uitvoeren binnen het systeem.
 
+### [Story map](./Storymap)
+Overzicht van de gebruikersacties en systeemfunctionaliteiten, gestructureerd per rol en verdeeld over MVP, Release 1 en toekomstige uitbreidingen.
 ---
