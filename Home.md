@@ -27,4 +27,5 @@ Een volledig uitgewerkt overzicht van alle actoren en de acties die zij kunnen u
 
 ### [Story map](./Storymap)
 Overzicht van de gebruikersacties en systeemfunctionaliteiten, gestructureerd per rol en verdeeld over MVP, Release 1 en toekomstige uitbreidingen.
+
 ---
