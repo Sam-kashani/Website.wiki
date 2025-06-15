@@ -25,11 +25,11 @@ Visueel overzicht van de databankstructuur met entiteiten, attributen en relatie
 ### [Persona's](./Persona's)
 Vier realistische persona’s die de belangrijkste rollen vertegenwoordigen: ouder, jongvolwassene, beheerder en bezoeker.
 
-### [Use Case Diagram](./Use-Case-Diagram)
-Een volledig uitgewerkt overzicht van alle actoren en de acties die zij kunnen uitvoeren binnen het systeem.
-
 ### [Story map](./Storymap)
 Overzicht van de gebruikersacties en systeemfunctionaliteiten, gestructureerd per rol en verdeeld over MVP, Release 1 en toekomstige uitbreidingen.
+
+### [Use Case Diagram](./Use-Case-Diagram)
+Een volledig uitgewerkt overzicht van alle actoren en de acties die zij kunnen uitvoeren binnen het systeem.
 
 ### [Wireframes](./Wireframes)
 Schetsen van de startpagina en kampdetailpagina, met focus op overzicht, inschrijving en visuele structuur van de kernfunctionaliteiten.
