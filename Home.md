@@ -19,6 +19,9 @@ UML-diagram van de klassenstructuur, met alle attributen en relaties zoals geïm
 ### [Conceptueel model](./Conceptueel-model)
 Beschrijving van de belangrijkste concepten in de applicatie en hoe ze logisch met elkaar verbonden zijn.
 
+### [ERD (Entity-Relationship Diagram)](./Entity-Relationship-Diagram)
+Visueel overzicht van de databankstructuur met entiteiten, attributen en relaties tussen deelnemers, kampen, inschrijvingen en activiteiten.
+
 ### [Persona's](./Persona's)
 Vier realistische persona’s die de belangrijkste rollen vertegenwoordigen: ouder, jongvolwassene, beheerder en bezoeker.
 
